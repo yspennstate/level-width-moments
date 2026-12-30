@@ -1,5 +1,7 @@
 # Moments of level widths in conditioned Galton–Watson trees
 
+Zenodo: [10.13140/rg.2.2.16333.19686](https://doi.org/10.13140/rg.2.2.16333.19686)
+
 Zenodo: [doi:10.5281/zenodo.23329407](https://doi.org/10.5281/zenodo.23329407) (all versions).
 
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
